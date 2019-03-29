@@ -9,3 +9,5 @@
 mangosteen系统是基于jacoco的on the fly 进行的开发，当你在页面上进行了一些操作时，就会在系统上清晰的看到，这些操作都执行过了哪些行代码，还有哪些行代码没有被执行。这时你就敢真的拍着胸脯说，老大，你看这些代码都被执行过了，放心上线吧！关于原理（我也不懂）和报告怎么看，报告颜色代表什么意义。我也不多介绍了，度娘有很多详细的篇幅说明，下面我就介绍一些mangosteen的简单功能。
 # mangosteen登陆
 ![login](https://github.com/guochangxie/mangosteen/blob/master/src/main/resources/static/images/icon/login.png)
+# mangosteen项目管理
+![](https://github.com/guochangxie/mangosteen/blob/master/src/main/resources/static/images/icon/project1.png)
