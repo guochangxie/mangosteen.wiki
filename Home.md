@@ -11,3 +11,9 @@ mangosteen系统是基于jacoco的on the fly 进行的开发，当你在页面�
 ![login](https://github.com/guochangxie/mangosteen/blob/master/src/main/resources/static/images/icon/login.png)
 # mangosteen项目管理
 ![](https://github.com/guochangxie/mangosteen/blob/master/src/main/resources/static/images/icon/project1.png)
+# mangosteen项目构建
+![](https://github.com/guochangxie/mangosteen/blob/master/src/main/resources/static/images/icon/build.png)
+# mangosteen覆盖率重置
+![](https://github.com/guochangxie/mangosteen/blob/master/src/main/resources/static/images/icon/reset.png)
+# mangosteen覆盖率查看
+![](https://github.com/guochangxie/mangosteen/blob/master/src/main/resources/static/images/icon/report.png)
