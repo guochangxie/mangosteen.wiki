@@ -19,3 +19,5 @@ mangosteen系统是基于jacoco的on the fly 进行的开发，当你在页面�
 mangosteen 使用springboot开发，只需clean package -Dmaven.test.skip打成jar包，nohup执行即可
 
 被监测tomcat配置：下载jacocoAgent.jar 放到tomcat lib目录，修改catalina.sh 文件加入JAVA_OPTS='-javaagent:$CATALINA_HOME/lib/jacocoagent.jar=output=tcpserver,address=*,port=8888,includes=com.pay.*'
+
+使用时请修改SvnManager和GitRepositoryImpl中的用户名密码
