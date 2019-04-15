@@ -22,5 +22,5 @@ mangosteen 使用springboot开发，只需clean package -Dmaven.test.skip打成j
 
 使用时请修改SvnManager和GitRepositoryImpl中的用户名密码
 
-#联系我
+# 联系我
 感兴趣的朋友可以加Q290984567交流
