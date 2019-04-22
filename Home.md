@@ -22,6 +22,7 @@ mangosteen 使用springboot开发，只需clean package -Dmaven.test.skip打成j
 
 # 使用
 1.请修改SvnManager和GitRepositoryImpl中的用户名密码;
+
 2.mangosteen.js中WebSocket的地址，此地址是为了查看构建时日志，需改为服务器部署的真实IP
 
 # 联系我
