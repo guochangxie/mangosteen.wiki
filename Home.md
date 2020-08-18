@@ -25,5 +25,3 @@ mangosteen 使用springboot开发，只需clean package -Dmaven.test.skip打成j
 
 2.mangosteen.js中WebSocket的地址，此地址是为了查看构建时日志，需改为服务器部署的真实IP
 
-# 联系我
-感兴趣的朋友可以加Q290984567交流
